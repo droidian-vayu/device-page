@@ -33,7 +33,7 @@
 
 # Installation
 
-**You can read the [wiki](https://github.com/droidian-vayu/device-page/wiki)**
+**You can read the [Droidian-images/Readme](https://github.com/droidian-vayu/droidian-images/blob/droidian/README.md)**
 
 # Support
 - Droidian on Poco X3 Pro telegram group: [@Droidian For Poco X3 Pro](https://t.me/droidian_vayu)
