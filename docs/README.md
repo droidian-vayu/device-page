@@ -1,23 +1,27 @@
-# Features & Usability
+# Features & Usability (option 1)
+⚠️ This chart is old and not updated ⚠️   
+Please look at the beginning of **[Wiki](https://github.com/droidian-vayu/device-page/wiki) for the last chart version.**
 
 |                               	|    	|                                  	|    	|                      	|   	|
 |-------------------------------	|----	|----------------------------------	|----	|----------------------	|---	|
-| Manual brightness              	|  ✅ 	| Battery lifetime > 24h from 100% 	|  ✅ 	| Automatic brightness  |  ✅	|
-| No reboot needed for 1 week    	|  ❔	| Fingerprint reader  	                |  ✅  	| Waydroid		|  ✅	|
-| Torchlight                    	|  ✅	| Boot into UI                     	|  ✅ 	| GPS ***               	|  ✅✖️ 	|
-| Vibration                     	|  ✅ 	| Hardware video playback          	|  ✅ 	| Proximity           	|  ✅ 	|
-| Flashlight                    	|  ✅	| Anbox patches                    	|  ✅ 	| Rotation            	|  ✅ 	|
-| Photo *                        	|  ✅✖️	| AppArmor patches                 	|  ✅ 	| Touchscreen          	|  ✅ 	|
-| Video *                        	|  ✅✖️	| Battery percentage               	|  ✅ 	| Earphones           	|  ✅	|
-| Switching between cameras     	|  ✅	| Offline charging                 	|  ✅	| Loudspeaker          	|  ✅	|
-| Dual SIM functionality        	| ✖️✖️ 	| Online charging                  	|  ✅ 	| Microphone          	|  ✅	|
+| Manual brightness             	|  ✅ 	| Battery lifetime > 24h from 100% 	|  ✅ 	| Automatic brightness  |  ✅	|
+| No reboot needed for 1 week    	|  ✅	| Fingerprint reader ****               |  ✖️  	| Waydroid		|  ✅	|
+| Torchlight                     	|  ✅	| Boot into UI                     	|  ✅ 	| GPS ***               |  ✅ 	|
+| Vibration                     	|  ✅ 	| Hardware video playback (only with Qt)|  ✅ 	| Proximity           	|  ✅ 	|
+| Flashlight                    	|  ✅	| Anbox patches                    	|  ✅	| Rotation            	|  ✅ 	|
+| Photo                         	|  ✅	| AppArmor patches              	|  ✖️✖️	| Touchscreen          	|  ✅ 	|
+| Video (4k)            	        |  ✅	| Battery percentage               	|  ✅ 	| Earphones (Jack)     	|  ✅ 	|
+| Switching between cameras *    	|  ✅	| Offline charging                 	|  ✅	| Loudspeaker          	|  ✅	|
+| Dual SIM functionality        	| ✖️✖️ 	| Online charging                  	|  ✅	| Microphone(Built&Back)|  ✅	|
 | Carrier info, signal strength 	|  ✅ 	| SD card detection and access     	|  ✅ 	| Volume control       	|  ✅ 	|
-| Data connection               	|  ✅ 	| RTC time                         	|  ✅ 	| Pin unlock           	|  ✅ 	|
-| Incoming, outgoing calls      	|  ✅ 	| Shutdown / Reboot                	|  ✅ 	| ADB access          	|  ✖️✖️ 	|
-| MMS in, out                   	|  ❔ 	| Wireless External monitor        	|  ✖️✖️	| MTP access           	|  ✅ 	|
-| SMS in, out                    	|  ✅ 	| Bluetooth                        	|  ✅ 	| WiFi			|  ✅	|
-| Change audio routing           	|  ✅	| Flight mode                      	|  ✅ 	| Hotspot		|  ✅	|
-| Voice in calls **               	|  ✅✖️ 	|
+| Data connection (4G ok)              	|  ✅ 	| RTC time (only in RO)                	|  ✅✖️	| Pin unlock           	|  ✅ 	|
+| Incoming, outgoing calls      	|  ✅ 	| Shutdown / Reboot                     |  ✅ 	| ADB access          	|  ✖️✖️ |
+| MMS in, out                   	| ✖️✖️	| Wireless External monitor        	|  ✖️✖️	| MTP access (client)  	|  ✅ 	|
+| SMS in, out                    	|  ✅ 	| Bluetooth                      	|  ✅ 	| WiFi (2.4GHz & 5GHz)  |  ✅	|
+| Change audio routing          	|  ✅	| GPU Support                   	|  ✅ 	| Hotspot		|  ✖️	|
+| Voice in calls **               	|  ✅	| NFC                                   |  ✖️✖️ | Flight mode           |  ✅	|
+| Volume control in calls            	|  ✅ 	| USB Network                           |  ✅   | Notification LED      |  ❔	|
+| Double touch to wake            	|  ✅ 	| FM radio                      	|  ❔ 	|
 
 - **✅** *Confirmed working.*
 - **✅✖️** *Working to some extent but with issues.*
@@ -25,11 +29,11 @@
 - **❔** *Not tested.*
 - **✖️✖️** *Global issue.*
 
-\* - Droidian camera may break. But you can use camera in waydroid, it should work.
+\* - Some time switching camera from Droidian to Waydroid break camera, it need to restart service. Look [here](https://github.com/droidian-vayu/device-page/wiki#camera-issues-on-droidian) and below
 
-\** - Voice works in calls, but you can't change the volume of earpiece
+\** - Voice works in calls, but you can't change the volume of earpiece, can be too loud.
 
-\*** - GPS works in Waydroid (though you may need to run GPSTest app from F-Droid to force it)
+\*** - GPS works in Droidian and Waydroid (thought you may need to run GPSTest app from F-Droid to force it). Look [here](https://github.com/droidian-vayu/device-page/wiki#gps)
 
 # Installation
 
