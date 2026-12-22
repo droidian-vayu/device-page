@@ -31,7 +31,7 @@ Please look at the beginning of **[Wiki](https://github.com/droidian-vayu/device
 
 \* - Some time switching camera from Droidian to Waydroid break camera, it need to restart service. Look [here](https://github.com/droidian-vayu/device-page/wiki#camera-issues-on-droidian) and below
 
-\** - Voice works in calls, but you can't change the volume of earpiece, can be too loud.
+\** - Voice works in calls, but the minimal volume of earpiece is still high.
 
 \*** - GPS works in Droidian and Waydroid (thought you may need to run GPSTest app from F-Droid to force it). Look [here](https://github.com/droidian-vayu/device-page/wiki#gps)
 
